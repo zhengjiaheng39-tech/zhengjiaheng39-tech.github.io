@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="StatAudit checks statistical claims in scientific reports by recomputing statistics from raw logs.">
+  <title>StatAudit | Jiaheng Zheng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    try {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch (error) {}
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: light-dark(#fff, #141414);
+      --text: light-dark(#1f2933, #e5e5e5);
+      --muted: light-dark(#5b6573, #b0b0b0);
+      --accent: light-dark(#4c1d95, #c4a8ff);
+      --border: light-dark(#e8e8e8, #444);
+    }
+    :root[data-theme="light"] { color-scheme: light; }
+    :root[data-theme="dark"] { color-scheme: dark; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.65 Inter, system-ui, sans-serif;
+    }
+    main { max-width: 960px; margin: 0 auto; padding: clamp(20px, 5vw, 64px); }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
+    h1 { font-size: clamp(2.5rem, 7vw, 4rem); margin: .8em 0 .15em; }
+    h2 { margin: 1.5em 0 .4em; }
+    p { max-width: 72ch; margin: 0 0 1em; color: var(--muted); }
+    .subtitle { font-size: 1.2rem; }
+    figure { margin: 1.75rem 0; }
+    figure img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; box-sizing: border-box; }
+    figcaption { margin-top: .5rem; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="index.html#experience">← Back to Selected Projects</a>
+    <h1>StatAudit</h1>
+    <p class="subtitle">Execution-grounded statistical auditing of scientific reports</p>
+    <p>Seeing a reported number can influence which statistic an auditor chooses to compute. StatAudit uses the report’s evaluation protocol and raw logs to compute an estimate while the claimed result is hidden. It then compares that estimate with the original claim to check whether the evidence supports it.</p>
+    <figure>
+      <a href="images/projects/stataudit-overview.webp">
+        <img src="images/projects/stataudit-overview.webp" width="1440" height="720" alt="StatAudit overview showing statistical error types, an example audit, and the benchmark and audit workflow">
+      </a>
+      <figcaption>StatAudit and StatAudit-Bench overview. Select the figure to view it at full size.</figcaption>
+    </figure>
+    <h2>StatAudit-Bench</h2>
+    <p>The benchmark tests whether auditors can verify valid reports and identify numerical or methodological errors across 560 reports covering seven error families.</p>
+  </main>
+</body>
+</html>
