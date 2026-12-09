@@ -411,6 +411,7 @@
     }
     .project-title { color: var(--text); font-size: 1.05rem; font-weight: 700; line-height: 1.35; }
     .project-description { color: var(--muted); font-size: 14px; margin-top: 5px; }
+    .project-description strong { color: var(--text); font-weight: 700; }
     .project-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
     .project-links a {
       padding: 2px 10px;
@@ -596,7 +597,7 @@
           <img class="project-image" src="images/projects/stataudit-overview.webp" width="1440" height="720" loading="lazy" alt="Overview of the StatAudit benchmark and its Compute and Compare workflow">
           <div>
             <h3 class="project-title">StatAudit</h3>
-            <p class="project-description">An execution-based auditor for statistical claims in scientific reports. StatAudit recomputes reported statistics from raw logs before seeing the claimed value, then compares its estimate against the original report.</p>
+            <p class="project-description">An <strong>execution-based auditor</strong> for statistical claims in scientific reports. StatAudit <strong>recomputes statistics from raw logs before seeing the claimed value</strong>, then compares its estimate against the original report.</p>
             <div class="project-links"><a href="stataudit.html">Project Page</a></div>
           </div>
         </article>
@@ -604,7 +605,7 @@
           <img class="project-image" src="images/projects/ccbench-figure1.webp" width="1440" height="794" loading="lazy" alt="Contact-to-Control Bench overview with nominal and narrow-stance quadruped pushes in MuJoCo">
           <div>
             <h3 class="project-title">Contact-to-Control Bench</h3>
-            <p class="project-description">A benchmark for quadruped pushing that tests which gait changes still let a robot complete the same push and whether collecting those variations improves a controller under a fixed data budget.</p>
+            <p class="project-description">A benchmark for quadruped pushing that tests <strong>which gait changes preserve task success</strong> and whether collecting those variations <strong>improves control under a fixed data budget</strong>.</p>
             <div class="project-links"><a href="ccbench.html" aria-label="Contact-to-Control Bench project page">Project Page</a></div>
           </div>
         </article>
