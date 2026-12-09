@@ -390,6 +390,38 @@
     .entry ul { margin: 8px 0 0 17px; color: var(--muted); font-size: 13px; line-height: 1.65; }
     .entry li + li { margin-top: 4px; }
 
+    /* Selected Projects */
+    .project-list { display: grid; }
+    .project {
+      display: grid;
+      grid-template-columns: minmax(0, 30%) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(16px, 3vw, 30px);
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .project:first-child { padding-top: 5px; }
+    .project:last-child { padding-bottom: 0; border-bottom: 0; }
+    .project-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, .16);
+    }
+    .project-title { color: var(--text); font-size: 1.05rem; font-weight: 700; line-height: 1.35; }
+    .project-description { color: var(--muted); font-size: 14px; margin-top: 5px; }
+    .project-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
+    .project-links a {
+      padding: 2px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: 5px;
+      color: var(--text);
+      font-size: .8rem;
+      font-weight: 500;
+    }
+    .project-links a:hover { background: var(--bg-alt); }
+
     /* Publications */
     .pub-item { padding: 18px 20px; margin-bottom: 12px; background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px; }
     .pub-item:last-child { border-bottom: 1px solid var(--border); margin-bottom: 0; }
@@ -440,6 +472,8 @@
       .hero h1 { font-size: 1.6rem; }
       .news-row { grid-template-columns: 1fr; gap: 2px; }
       .news-date { padding-top: 0; }
+      .project { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+      .project-image { max-width: 240px; }
       .entry-head { flex-direction: column; gap: 2px; }
       .entry-date { white-space: normal; }
       .contact-grid { grid-template-columns: 1fr; gap: 5px; }
@@ -461,7 +495,7 @@
         <li><a href="#about" class="active">About Me</a></li>
         <li><a href="#news">News</a></li>
         <li><a href="#education">Education</a></li>
-        <li><a href="#experience">Project</a></li>
+        <li><a href="#experience">Projects</a></li>
         <li><a href="#publications">Publications</a></li>
         <li><a href="#honors">Honors</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -556,7 +590,41 @@
     </section>
 
     <section id="experience" class="section">
-      <div class="section-heading"><span class="section-icon" aria-hidden="true">💼</span> <span class="section-title">Project</span></div>
+      <h2 class="section-heading"><span class="section-title">Selected Projects</span></h2>
+      <div class="project-list">
+        <article class="project">
+          <img class="project-image" src="images/projects/diffusion-remasking.webp" width="480" height="320" loading="lazy" alt="">
+          <div>
+            <h3 class="project-title">Conformal Remasking for Diffusion Language Models</h3>
+            <p class="project-description">Developing a training-free remasking strategy that uses conformal calibration to decide which tokens to revise. The project also explores adaptive calibration when the distribution shifts.</p>
+            <div class="project-links"><a href="cv.html#diffusion-remasking" aria-label="Conformal remasking details in CV">Details in CV</a></div>
+          </div>
+        </article>
+        <article class="project">
+          <img class="project-image" src="images/projects/spatiotemporal-boundary.webp" width="480" height="320" loading="lazy" alt="">
+          <div>
+            <h3 class="project-title">Moving Spatiotemporal Boundaries in LC Transmission Lines</h3>
+            <p class="project-description">Built MATLAB FDTD simulations to study wave propagation under space-time modulation. Used Floquet–Bloch analysis to characterize bandgaps and investigated modes localized near a moving interface.</p>
+            <div class="project-links"><a href="cv.html#spatiotemporal-boundary" aria-label="LC transmission line details in CV">Details in CV</a></div>
+          </div>
+        </article>
+        <article class="project">
+          <img class="project-image" src="images/projects/machine-translation.webp" width="480" height="320" loading="lazy" alt="">
+          <div>
+            <h3 class="project-title">Transformer-Based Machine Translation</h3>
+            <p class="project-description">Reproduced and fine-tuned a Transformer model for English-to-Italian translation as an independent project.</p>
+            <div class="project-links"><a href="cv.html#machine-translation" aria-label="Machine translation details in CV">Details in CV</a></div>
+          </div>
+        </article>
+        <article class="project">
+          <img class="project-image" src="images/projects/computational-imaging.webp" width="480" height="320" loading="lazy" alt="">
+          <div>
+            <h3 class="project-title">Computational Optical Imaging</h3>
+            <p class="project-description">Studied computational imaging at SUSTech’s M-Lab and gained hands-on experience assembling optical setups.</p>
+            <div class="project-links"><a href="cv.html#computational-imaging" aria-label="Computational optical imaging details in CV">Details in CV</a></div>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section id="publications" class="section">
