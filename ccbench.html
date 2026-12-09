@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact-to-Control Bench evaluates quadruped pushing across gait changes under a fixed data budget.">
+  <title>Contact-to-Control Bench | Jiaheng Zheng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    try {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch (error) {}
+  </script>
+  <link rel="stylesheet" href="project-page.css">
+</head>
+<body>
+  <main>
+    <a href="index.html#experience">← Back to Selected Projects</a>
+    <h1>Contact-to-Control Bench</h1>
+    <p class="subtitle">Which gait changes preserve a push, and when are they worth sampling?</p>
+    <p>A quadruped can push the same object from different foot placements. This benchmark first tests a frozen controller under a gait change. It then compares policies trained at the same collection budget, using either another routine push or a push under the changed gait.</p>
+    <figure>
+      <a href="images/projects/ccbench-figure1.webp">
+        <img src="images/projects/ccbench-figure1.webp" width="1440" height="794" alt="Benchmark overview showing nominal and narrow-stance pushes, evaluation stages, and criteria for judging the value of collecting each variation">
+      </a>
+      <figcaption>Original benchmark overview, including the completed stance study and planned evaluations. Select the figure to view it at full size.</figcaption>
+    </figure>
+    <h2>MuJoCo stance study</h2>
+    <p>The study uses box and cylinder pushes to separate short-horizon prediction accuracy from closed-loop pushing success. Narrow-stance training data improved object-velocity prediction on narrow-stance trajectories. The same change did not improve box-push success on narrow starts in the pilot.</p>
+  </main>
+</body>
+</html>
